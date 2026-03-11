@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suppression des données – BÄEAT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --mint: #A8D5C2;
+      --mint-light: #D6EEE6;
+      --mint-dark: #6BB89E;
+      --rose: #E8B4B8;
+      --rose-light: #F5DEDE;
+      --beige: #F5EFE6;
+      --beige-dark: #E8DDD0;
+      --text: #2C2C2C;
+      --text-light: #6B6B6B;
+      --white: #FDFAF7;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--white); color: var(--text); line-height: 1.7; }
+
+    header {
+      background: linear-gradient(135deg, var(--mint) 0%, var(--mint-dark) 50%, #5BA88E 100%);
+      padding: 60px 24px 50px;
+      text-align: center;
+    }
+    .logo { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 600; color: white; letter-spacing: 0.04em; margin-bottom: 8px; }
+    header p { color: rgba(255,255,255,0.85); font-size: 1rem; font-weight: 300; }
+
+    main { max-width: 640px; margin: 0 auto; padding: 48px 24px 80px; }
+
+    .intro-card {
+      background: var(--beige);
+      border-left: 4px solid var(--mint-dark);
+      border-radius: 0 12px 12px 0;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+      font-size: 0.97rem;
+      color: var(--text-light);
+    }
+
+    h2 { font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 16px; color: var(--text); }
+
+    .steps { list-style: none; margin-bottom: 36px; }
+    .steps li {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--beige-dark);
+    }
+    .steps li:last-child { border-bottom: none; }
+    .step-num {
+      width: 32px; height: 32px;
+      background: var(--mint-dark);
+      color: white;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 500;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step-text { font-size: 0.95rem; color: var(--text-light); }
+    .step-text strong { color: var(--text); }
+
+    .data-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.9rem; }
+    .data-table th {
+      background: var(--mint-dark);
+      color: white;
+      padding: 10px 16px;
+      text-align: left;
+      font-weight: 500;
+    }
+    .data-table td { padding: 10px 16px; border-bottom: 1px solid var(--beige-dark); color: var(--text-light); }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:nth-child(even) td { background: var(--beige); }
+
+    .cta-box {
+      background: linear-gradient(135deg, var(--beige) 0%, var(--rose-light) 100%);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .cta-box p { color: var(--text-light); margin-bottom: 16px; font-size: 0.95rem; }
+    .email-link {
+      display: inline-block;
+      background: var(--mint-dark);
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .note { font-size: 0.82rem; color: #aaa; margin-top: 12px; }
+
+    footer { text-align: center; padding: 30px 24px; font-size: 0.8rem; color: var(--text-light); border-top: 1px solid var(--beige-dark); }
+    footer span { color: var(--mint-dark); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">👩‍🍳 BÄEAT</div>
+    <p>Demande de suppression des données</p>
+  </header>
+
+  <main>
+
+    <div class="intro-card">
+      Conformément au RGPD, vous avez le droit de demander la suppression de toutes vos données personnelles associées à l'application <strong>BÄEAT</strong>. Voici comment procéder.
+    </div>
+
+    <h2>Comment demander la suppression ?</h2>
+
+    <ul class="steps">
+      <li>
+        <div class="step-num">1</div>
+        <div class="step-text">Envoyez un e-mail à <strong>contact@baeat.app</strong> avec l'objet : <strong>"Suppression de mes données"</strong></div>
+      </li>
+      <li>
+        <div class="step-num">2</div>
+        <div class="step-text">Indiquez <strong>l'adresse e-mail</strong> associée à votre compte BÄEAT pour que nous puissions identifier vos données</div>
+      </li>
+      <li>
+        <div class="step-num">3</div>
+        <div class="step-text">Nous accusons réception sous <strong>48h</strong> et traitons votre demande dans un délai de <strong>30 jours maximum</strong></div>
+      </li>
+    </ul>
+
+    <h2>Données supprimées</h2>
+    <table class="data-table">
+      <tr><th>Type de données</th><th>Délai de suppression</th></tr>
+      <tr><td>Adresse e-mail et compte</td><td>Immédiat</td></tr>
+      <tr><td>Préférences alimentaires</td><td>Immédiat</td></tr>
+      <tr><td>Menus et listes de courses</td><td>Immédiat</td></tr>
+      <tr><td>Données d'utilisation</td><td>30 jours</td></tr>
+      <tr><td>Journaux techniques anonymisés</td><td>90 jours</td></tr>
+    </table>
+
+    <div class="cta-box">
+      <h2>Envoyer votre demande</h2>
+      <p>Notre équipe traite chaque demande manuellement avec soin.</p>
+      <a href="mailto:contact@baeat.app?subject=Suppression%20de%20mes%20données" class="email-link">contact@baeat.app</a>
+      <p class="note">Réponse sous 48h · Suppression complète sous 30 jours</p>
+    </div>
+
+  </main>
+
+  <footer>
+    © 2025 <span>BÄEAT</span> — <a href="/baeat-privacy" style="color: var(--mint-dark);">Politique de confidentialité</a>
+  </footer>
+
+</body>
+</html>
