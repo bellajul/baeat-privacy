@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de Confidentialité – BÄEAT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --mint: #A8D5C2;
+      --mint-light: #D6EEE6;
+      --mint-dark: #6BB89E;
+      --rose: #E8B4B8;
+      --rose-light: #F5DEDE;
+      --beige: #F5EFE6;
+      --beige-dark: #E8DDD0;
+      --text: #2C2C2C;
+      --text-light: #6B6B6B;
+      --white: #FDFAF7;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, var(--mint) 0%, var(--mint-dark) 50%, #5BA88E 100%);
+      padding: 60px 24px 50px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: -40px; right: -40px;
+      width: 200px; height: 200px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; left: -30px;
+      width: 160px; height: 160px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 600;
+      color: white;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo-emoji { font-size: 1.6rem; margin-right: 6px; }
+
+    header p {
+      color: rgba(255,255,255,0.85);
+      font-size: 1rem;
+      font-weight: 300;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Main */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* Update badge */
+    .update-badge {
+      display: inline-block;
+      background: var(--mint-light);
+      color: var(--mint-dark);
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 5px 14px;
+      border-radius: 20px;
+      margin-bottom: 36px;
+      letter-spacing: 0.03em;
+    }
+
+    /* Intro card */
+    .intro-card {
+      background: var(--beige);
+      border-left: 4px solid var(--mint-dark);
+      border-radius: 0 12px 12px 0;
+      padding: 24px 28px;
+      margin-bottom: 48px;
+      font-size: 0.97rem;
+      color: var(--text-light);
+    }
+
+    .intro-card strong { color: var(--text); }
+
+    /* Section */
+    section {
+      margin-bottom: 44px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .section-number {
+      width: 32px; height: 32px;
+      background: var(--mint-dark);
+      color: white;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      margin-bottom: 12px;
+    }
+
+    /* List */
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      padding: 8px 0 8px 20px;
+      position: relative;
+      font-size: 0.93rem;
+      color: var(--text-light);
+      border-bottom: 1px solid var(--beige-dark);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--mint-dark);
+      font-weight: 500;
+    }
+
+    /* Info box */
+    .info-box {
+      background: var(--rose-light);
+      border: 1px solid var(--rose);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-top: 14px;
+    }
+
+    .info-box p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #8B5E60;
+    }
+
+    .info-box strong { color: #7A4E50; }
+
+    /* Highlight box */
+    .highlight-box {
+      background: var(--mint-light);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 14px;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: #3D7A64;
+      font-size: 0.92rem;
+    }
+
+    /* Contact */
+    .contact-section {
+      background: linear-gradient(135deg, var(--beige) 0%, var(--rose-light) 100%);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      margin-top: 52px;
+    }
+
+    .contact-section h2 {
+      margin-bottom: 10px;
+    }
+
+    .contact-section p { margin-bottom: 16px; }
+
+    .email-link {
+      display: inline-block;
+      background: var(--mint-dark);
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: background 0.2s;
+    }
+
+    .email-link:hover { background: #4A9A80; }
+
+    /* Divider */
+    .divider {
+      height: 1px;
+      background: var(--beige-dark);
+      margin: 40px 0;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 30px 24px;
+      font-size: 0.8rem;
+      color: var(--text-light);
+      border-top: 1px solid var(--beige-dark);
+    }
+
+    footer span { color: var(--mint-dark); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><span class="logo-emoji">👩‍🍳</span>BÄEAT</div>
+    <p>Politique de Confidentialité</p>
+  </header>
+
+  <main>
+
+    <div class="update-badge">Dernière mise à jour : mars 2025</div>
+
+    <div class="intro-card">
+      <strong>BÄEAT</strong> est une application de planification de menus cachères pour les familles juives. Nous prenons la confidentialité de vos données très au sérieux. Cette page explique clairement quelles données nous collectons, pourquoi, et comment vous pouvez les contrôler.
+    </div>
+
+    <!-- 1 -->
+    <section>
+      <div class="section-header">
+        <div class="section-number">1</div>
+        <h2>Données collectées</h2>
+      </div>
+      <p>Pour fonctionner, BÄEAT collecte les informations suivantes :</p>
+      <ul>
+        <li><strong>Adresse e-mail</strong> — pour créer et sécuriser votre compte</li>
+        <li><strong>Préférences alimentaires</strong> — régime kasher, restrictions, allergies éventuelles</li>
+        <li><strong>Données d'utilisation</strong> — menus générés, recettes consultées, listes de courses créées</li>
+        <li><strong>Informations techniques</strong> — type d'appareil, version de l'app, journaux d'erreurs anonymisés</li>
+      </ul>
+      <div class="highlight-box">
+        <p>✓ Nous ne collectons <strong>pas</strong> votre nom, numéro de téléphone, localisation GPS, ni aucune donnée de paiement.</p>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- 2 -->
+    <section>
+      <div class="section-header">
+        <div class="section-number">2</div>
+        <h2>Utilisation des données</h2>
+      </div>
+      <p>Vos données sont utilisées exclusivement pour :</p>
+      <ul>
+        <li>Générer vos menus hebdomadaires personnalisés</li>
+        <li>Mémoriser vos préférences entre les sessions</li>
+        <li>Améliorer les recettes et fonctionnalités de l'application</li>
+        <li>Vous envoyer des notifications liées à votre compte (si activées)</li>
+        <li>Assurer la sécurité et le bon fonctionnement du service</li>
+      </ul>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- 3 -->
+    <section>
+      <div class="section-header">
+        <div class="section-number">3</div>
+        <h2>Partage des données</h2>
+      </div>
+      <p>Nous ne vendons, ne louons et ne partageons jamais vos données personnelles à des tiers à des fins commerciales.</p>
+      <p>Vos données peuvent être transmises uniquement à :</p>
+      <ul>
+        <li><strong>Supabase</strong> — hébergement sécurisé de la base de données (serveurs en Europe)</li>
+        <li><strong>Expo / Apple / Google</strong> — distribution technique de l'application</li>
+        <li><strong>Autorités légales</strong> — uniquement si requis par la loi</li>
+      </ul>
+      <div class="info-box">
+        <p>Tous nos prestataires sont contractuellement tenus de protéger vos données et de ne pas les utiliser à d'autres fins.</p>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- 4 -->
+    <section>
+      <div class="section-header">
+        <div class="section-number">4</div>
+        <h2>Conservation des données</h2>
+      </div>
+      <p>Vos données sont conservées tant que votre compte est actif. En cas de suppression de compte, toutes vos données personnelles sont effacées sous <strong>30 jours</strong>.</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- 5 -->
+    <section>
+      <div class="section-header">
+        <div class="section-number">5</div>
+        <h2>Vos droits</h2>
+      </div>
+      <p>Conformément au RGPD, vous avez le droit de :</p>
+      <ul>
+        <li><strong>Accéder</strong> à toutes vos données personnelles</li>
+        <li><strong>Rectifier</strong> des informations inexactes</li>
+        <li><strong>Supprimer</strong> votre compte et toutes vos données</li>
+        <li><strong>Exporter</strong> vos données dans un format lisible</li>
+        <li><strong>Vous opposer</strong> à certains traitements de données</li>
+      </ul>
+      <div class="highlight-box">
+        <p>Pour exercer ces droits, contactez-nous à l'adresse ci-dessous. Nous répondons dans un délai de <strong>30 jours</strong>.</p>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- 6 -->
+    <section>
+      <div class="section-header">
+        <div class="section-number">6</div>
+        <h2>Sécurité</h2>
+      </div>
+      <p>Nous utilisons des mesures de sécurité standard de l'industrie : chiffrement HTTPS, authentification sécurisée via Supabase Auth, et accès restreint aux données en interne.</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- 7 -->
+    <section>
+      <div class="section-header">
+        <div class="section-number">7</div>
+        <h2>Enfants</h2>
+      </div>
+      <p>BÄEAT est destiné aux adultes et parents. Nous ne collectons pas sciemment de données concernant des enfants de moins de 13 ans.</p>
+    </section>
+
+    <!-- Contact -->
+    <div class="contact-section">
+      <h2>Nous contacter</h2>
+      <p>Pour toute question relative à votre vie privée ou pour demander la suppression de vos données :</p>
+      <a href="/cdn-cgi/l/email-protection#d5b6babba1b4b6a195b7b4b0b4a1fbb4a5a5" class="email-link"><span class="__cf_email__" data-cfemail="83e0ecedf7e2e0f7c3e1e2e6e2f7ade2f3f3">[email&#160;protected]</span></a>
+      <p style="margin-top: 16px; font-size: 0.82rem; color: #999;">Réponse garantie sous 30 jours</p>
+    </div>
+
+  </main>
+
+  <footer>
+    © 2025 <
